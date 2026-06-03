@@ -1,0 +1,3 @@
+﻿interprete,audio,pulsos_csv,pulsos_usados,intervalos_usados,duracion_media_entre_pulsos_s,energia_rango_relativo,disonancia_media_relativa
+Alfred Cortot,entradas_pulsos\audio_con_clicks\Chopin__Scherzo_Cortot_pulsos.wav,entradas_pulsos\Chopin__Scherzo_Cortot_pulsos_20260601_124847.csv,85,84,1.0,0.908610582968981,0.33052974348266406
+Claudio Arrau,entradas_pulsos\audio_con_clicks\Chopin__Scherzo_Arrau_pulsos.wav,entradas_pulsos\Chopin__Scherzo_Arrau_pulsos_20260601_124841.csv,107,106,1.0,0.9999957157840274,0.34698348797965456

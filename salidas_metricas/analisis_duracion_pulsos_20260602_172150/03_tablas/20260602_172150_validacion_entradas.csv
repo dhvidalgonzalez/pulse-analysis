@@ -1,0 +1,3 @@
+﻿interprete,csv_pulsos_archivo,columna_tiempo_csv,cantidad_pulsos,cantidad_intervalos,primer_pulso_segundos,ultimo_pulso_segundos
+Arrau,Chopin__Scherzo_Arrau_pulsos_20260601_131127.csv,time_seconds,130,129,7.049256,103.12813
+Cortot,Chopin__Scherzo_Cortot_pulsos_20260601_222725.csv,time_seconds,130,129,1.77484,82.782677

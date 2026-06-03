@@ -1,0 +1,8 @@
+{
+  "00_waveform": "La amplitud sonora se normaliza dividiendo la señal por el valor absoluto máximo de la propia grabación. Sirve para visualizar forma de onda y ubicación de pulsos, no para comparar volumen absoluto entre registros discográficos.",
+  "01_duration": "La duración entre pulsos corresponde al tiempo real, en segundos, entre un pulso y el siguiente. La línea horizontal marca la duración teórica de referencia calculada desde 130 pulsaciones por minuto.",
+  "02_tempo_gesture": "La variación local del tempo compara cada intervalo con la mediana local de su entorno. Valores positivos indican expansión temporal; valores negativos indican compresión o aceleración local.",
+  "03_energy": "La energía sonora por pulso se calcula como RMS dentro de cada intervalo y se normaliza respecto al máximo de cada interpretación.",
+  "04_chroma": "La intensidad por altura musical usa chroma acústico: agrupa la energía de la señal en clases de altura, independiente de la octava.",
+  "05_dissonance": "La disonancia acústica es una aproximación de rugosidad espectral: estima interacción entre parciales cercanos detectados en la señal. Debe leerse como indicio acústico, no como análisis armónico tradicional."
+}

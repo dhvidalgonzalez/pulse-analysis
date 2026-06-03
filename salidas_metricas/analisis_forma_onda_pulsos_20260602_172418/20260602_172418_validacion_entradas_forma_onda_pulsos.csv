@@ -1,0 +1,3 @@
+﻿interprete,audio_archivo,csv_pulsos_archivo,columna_tiempo_csv,sample_rate,duracion_audio_segundos,cantidad_pulsos,cantidad_intervalos,primer_pulso_segundos,ultimo_pulso_segundos,pulsos_dentro_audio
+Arrau,Chopin_ Scherzo_Arrau.mp3,Chopin__Scherzo_Arrau_pulsos_20260601_131127.csv,time_seconds,44100,107.44269841269842,130,129,7.049256,103.12813,True
+Cortot,Chopin_ Scherzo_Cortot.mp3,Chopin__Scherzo_Cortot_pulsos_20260601_222725.csv,time_seconds,44100,85.21249433106576,130,129,1.77484,82.782677,True
