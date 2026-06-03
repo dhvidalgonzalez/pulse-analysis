@@ -1,0 +1,812 @@
+{
+  "schema_version": 1,
+  "program": "Marcador híbrido de pulsos",
+  "saved_at": "2026-06-01T09:57:29",
+  "session_name": "Alfred Cortot_ Chopin Scherzo No (mp3cut.net)",
+  "audio": {
+    "name": "Alfred Cortot_ Chopin Scherzo No (mp3cut.net).mp3",
+    "path": "audio_segmentado\\Alfred Cortot_ Chopin Scherzo No (mp3cut.net).mp3",
+    "size_bytes": 812467,
+    "modified_time": 1780320443.0242987,
+    "duration_seconds": 85.212517
+  },
+  "state": {
+    "beats": [
+      1.774839736,
+      2.588307948,
+      3.59193756,
+      4.384276728,
+      5.00758354,
+      5.694277485,
+      6.09572933,
+      6.634519964,
+      7.361282076,
+      8.091924434,
+      8.984219705,
+      9.777248605,
+      10.431559252,
+      10.590027085,
+      10.769623963,
+      11.031098455,
+      11.648857248,
+      12.279576016,
+      12.925414755,
+      13.503213627,
+      14.132852397,
+      14.825671044,
+      15.5136297,
+      16.196728366,
+      16.823127142,
+      17.440885936,
+      18.079164689,
+      18.737963402,
+      19.383802141,
+      20.02964088,
+      20.675479618,
+      21.321318357,
+      21.950957127,
+      22.56871592,
+      23.212394663,
+      23.865793387,
+      24.539712071,
+      25.213630755,
+      25.887549438,
+      26.565248115,
+      27.267246744,
+      27.955745399,
+      28.703103939,
+      29.326802721,
+      30.037441333,
+      30.655200127,
+      31.287538892,
+      31.913937668,
+      32.484176554,
+      33.073855403,
+      33.67433423,
+      34.292093023,
+      34.889331857,
+      35.50223066,
+      36.084889522,
+      36.646488425,
+      37.275047197,
+      37.948965881,
+      38.566724674,
+      39.164503507,
+      39.80818225,
+      40.499920899,
+      41.201919528,
+      41.899598165,
+      42.582696831,
+      43.256615514,
+      43.902454253,
+      44.571512946,
+      45.211951695,
+      45.819450509,
+      46.439369298,
+      47.105187998,
+      47.779106681,
+      48.46598534,
+      49.184723936,
+      49.854322628,
+      50.521221326,
+      51.143300111,
+      51.768618889,
+      52.402037652,
+      53.037076412,
+      53.727195064,
+      54.398413753,
+      55.035612509,
+      55.653371302,
+      56.271130095,
+      56.888888889,
+      57.506647682,
+      58.124406476,
+      58.742165269,
+      59.359924063,
+      60.023042767,
+      60.618661604,
+      61.225620419,
+      61.830959236,
+      62.46923799,
+      63.112916733,
+      63.730675526,
+      64.360314296,
+      65.039632969,
+      65.698431683,
+      66.367490376,
+      67.021429099,
+      67.734227707,
+      68.43892633,
+      69.203564837,
+      69.846163582,
+      70.585962137,
+      71.259880821,
+      71.924619522,
+      72.598538206,
+      73.2670569,
+      73.923155619,
+      74.597074303,
+      75.251013025,
+      75.924931709,
+      76.680930233,
+      77.45528872,
+      78.129207404,
+      78.845246005,
+      79.575324579,
+      80.282723198,
+      80.928561936,
+      81.574400675,
+      82.220239414,
+      82.858518167,
+      83.448197015,
+      84.02437589,
+      84.604334757,
+      85.194013605
+    ],
+    "beat_rows": [
+      {
+        "beat_number": 1,
+        "time_seconds": 1.774839736,
+        "time_mmss": "00:01.775"
+      },
+      {
+        "beat_number": 2,
+        "time_seconds": 2.588307948,
+        "time_mmss": "00:02.588"
+      },
+      {
+        "beat_number": 3,
+        "time_seconds": 3.59193756,
+        "time_mmss": "00:03.592"
+      },
+      {
+        "beat_number": 4,
+        "time_seconds": 4.384276728,
+        "time_mmss": "00:04.384"
+      },
+      {
+        "beat_number": 5,
+        "time_seconds": 5.00758354,
+        "time_mmss": "00:05.008"
+      },
+      {
+        "beat_number": 6,
+        "time_seconds": 5.694277485,
+        "time_mmss": "00:05.694"
+      },
+      {
+        "beat_number": 7,
+        "time_seconds": 6.09572933,
+        "time_mmss": "00:06.096"
+      },
+      {
+        "beat_number": 8,
+        "time_seconds": 6.634519964,
+        "time_mmss": "00:06.635"
+      },
+      {
+        "beat_number": 9,
+        "time_seconds": 7.361282076,
+        "time_mmss": "00:07.361"
+      },
+      {
+        "beat_number": 10,
+        "time_seconds": 8.091924434,
+        "time_mmss": "00:08.092"
+      },
+      {
+        "beat_number": 11,
+        "time_seconds": 8.984219705,
+        "time_mmss": "00:08.984"
+      },
+      {
+        "beat_number": 12,
+        "time_seconds": 9.777248605,
+        "time_mmss": "00:09.777"
+      },
+      {
+        "beat_number": 13,
+        "time_seconds": 10.431559252,
+        "time_mmss": "00:10.432"
+      },
+      {
+        "beat_number": 14,
+        "time_seconds": 10.590027085,
+        "time_mmss": "00:10.590"
+      },
+      {
+        "beat_number": 15,
+        "time_seconds": 10.769623963,
+        "time_mmss": "00:10.770"
+      },
+      {
+        "beat_number": 16,
+        "time_seconds": 11.031098455,
+        "time_mmss": "00:11.031"
+      },
+      {
+        "beat_number": 17,
+        "time_seconds": 11.648857248,
+        "time_mmss": "00:11.649"
+      },
+      {
+        "beat_number": 18,
+        "time_seconds": 12.279576016,
+        "time_mmss": "00:12.280"
+      },
+      {
+        "beat_number": 19,
+        "time_seconds": 12.925414755,
+        "time_mmss": "00:12.925"
+      },
+      {
+        "beat_number": 20,
+        "time_seconds": 13.503213627,
+        "time_mmss": "00:13.503"
+      },
+      {
+        "beat_number": 21,
+        "time_seconds": 14.132852397,
+        "time_mmss": "00:14.133"
+      },
+      {
+        "beat_number": 22,
+        "time_seconds": 14.825671044,
+        "time_mmss": "00:14.826"
+      },
+      {
+        "beat_number": 23,
+        "time_seconds": 15.5136297,
+        "time_mmss": "00:15.514"
+      },
+      {
+        "beat_number": 24,
+        "time_seconds": 16.196728366,
+        "time_mmss": "00:16.197"
+      },
+      {
+        "beat_number": 25,
+        "time_seconds": 16.823127142,
+        "time_mmss": "00:16.823"
+      },
+      {
+        "beat_number": 26,
+        "time_seconds": 17.440885936,
+        "time_mmss": "00:17.441"
+      },
+      {
+        "beat_number": 27,
+        "time_seconds": 18.079164689,
+        "time_mmss": "00:18.079"
+      },
+      {
+        "beat_number": 28,
+        "time_seconds": 18.737963402,
+        "time_mmss": "00:18.738"
+      },
+      {
+        "beat_number": 29,
+        "time_seconds": 19.383802141,
+        "time_mmss": "00:19.384"
+      },
+      {
+        "beat_number": 30,
+        "time_seconds": 20.02964088,
+        "time_mmss": "00:20.030"
+      },
+      {
+        "beat_number": 31,
+        "time_seconds": 20.675479618,
+        "time_mmss": "00:20.675"
+      },
+      {
+        "beat_number": 32,
+        "time_seconds": 21.321318357,
+        "time_mmss": "00:21.321"
+      },
+      {
+        "beat_number": 33,
+        "time_seconds": 21.950957127,
+        "time_mmss": "00:21.951"
+      },
+      {
+        "beat_number": 34,
+        "time_seconds": 22.56871592,
+        "time_mmss": "00:22.569"
+      },
+      {
+        "beat_number": 35,
+        "time_seconds": 23.212394663,
+        "time_mmss": "00:23.212"
+      },
+      {
+        "beat_number": 36,
+        "time_seconds": 23.865793387,
+        "time_mmss": "00:23.866"
+      },
+      {
+        "beat_number": 37,
+        "time_seconds": 24.539712071,
+        "time_mmss": "00:24.540"
+      },
+      {
+        "beat_number": 38,
+        "time_seconds": 25.213630755,
+        "time_mmss": "00:25.214"
+      },
+      {
+        "beat_number": 39,
+        "time_seconds": 25.887549438,
+        "time_mmss": "00:25.888"
+      },
+      {
+        "beat_number": 40,
+        "time_seconds": 26.565248115,
+        "time_mmss": "00:26.565"
+      },
+      {
+        "beat_number": 41,
+        "time_seconds": 27.267246744,
+        "time_mmss": "00:27.267"
+      },
+      {
+        "beat_number": 42,
+        "time_seconds": 27.955745399,
+        "time_mmss": "00:27.956"
+      },
+      {
+        "beat_number": 43,
+        "time_seconds": 28.703103939,
+        "time_mmss": "00:28.703"
+      },
+      {
+        "beat_number": 44,
+        "time_seconds": 29.326802721,
+        "time_mmss": "00:29.327"
+      },
+      {
+        "beat_number": 45,
+        "time_seconds": 30.037441333,
+        "time_mmss": "00:30.037"
+      },
+      {
+        "beat_number": 46,
+        "time_seconds": 30.655200127,
+        "time_mmss": "00:30.655"
+      },
+      {
+        "beat_number": 47,
+        "time_seconds": 31.287538892,
+        "time_mmss": "00:31.288"
+      },
+      {
+        "beat_number": 48,
+        "time_seconds": 31.913937668,
+        "time_mmss": "00:31.914"
+      },
+      {
+        "beat_number": 49,
+        "time_seconds": 32.484176554,
+        "time_mmss": "00:32.484"
+      },
+      {
+        "beat_number": 50,
+        "time_seconds": 33.073855403,
+        "time_mmss": "00:33.074"
+      },
+      {
+        "beat_number": 51,
+        "time_seconds": 33.67433423,
+        "time_mmss": "00:33.674"
+      },
+      {
+        "beat_number": 52,
+        "time_seconds": 34.292093023,
+        "time_mmss": "00:34.292"
+      },
+      {
+        "beat_number": 53,
+        "time_seconds": 34.889331857,
+        "time_mmss": "00:34.889"
+      },
+      {
+        "beat_number": 54,
+        "time_seconds": 35.50223066,
+        "time_mmss": "00:35.502"
+      },
+      {
+        "beat_number": 55,
+        "time_seconds": 36.084889522,
+        "time_mmss": "00:36.085"
+      },
+      {
+        "beat_number": 56,
+        "time_seconds": 36.646488425,
+        "time_mmss": "00:36.646"
+      },
+      {
+        "beat_number": 57,
+        "time_seconds": 37.275047197,
+        "time_mmss": "00:37.275"
+      },
+      {
+        "beat_number": 58,
+        "time_seconds": 37.948965881,
+        "time_mmss": "00:37.949"
+      },
+      {
+        "beat_number": 59,
+        "time_seconds": 38.566724674,
+        "time_mmss": "00:38.567"
+      },
+      {
+        "beat_number": 60,
+        "time_seconds": 39.164503507,
+        "time_mmss": "00:39.165"
+      },
+      {
+        "beat_number": 61,
+        "time_seconds": 39.80818225,
+        "time_mmss": "00:39.808"
+      },
+      {
+        "beat_number": 62,
+        "time_seconds": 40.499920899,
+        "time_mmss": "00:40.500"
+      },
+      {
+        "beat_number": 63,
+        "time_seconds": 41.201919528,
+        "time_mmss": "00:41.202"
+      },
+      {
+        "beat_number": 64,
+        "time_seconds": 41.899598165,
+        "time_mmss": "00:41.900"
+      },
+      {
+        "beat_number": 65,
+        "time_seconds": 42.582696831,
+        "time_mmss": "00:42.583"
+      },
+      {
+        "beat_number": 66,
+        "time_seconds": 43.256615514,
+        "time_mmss": "00:43.257"
+      },
+      {
+        "beat_number": 67,
+        "time_seconds": 43.902454253,
+        "time_mmss": "00:43.902"
+      },
+      {
+        "beat_number": 68,
+        "time_seconds": 44.571512946,
+        "time_mmss": "00:44.572"
+      },
+      {
+        "beat_number": 69,
+        "time_seconds": 45.211951695,
+        "time_mmss": "00:45.212"
+      },
+      {
+        "beat_number": 70,
+        "time_seconds": 45.819450509,
+        "time_mmss": "00:45.819"
+      },
+      {
+        "beat_number": 71,
+        "time_seconds": 46.439369298,
+        "time_mmss": "00:46.439"
+      },
+      {
+        "beat_number": 72,
+        "time_seconds": 47.105187998,
+        "time_mmss": "00:47.105"
+      },
+      {
+        "beat_number": 73,
+        "time_seconds": 47.779106681,
+        "time_mmss": "00:47.779"
+      },
+      {
+        "beat_number": 74,
+        "time_seconds": 48.46598534,
+        "time_mmss": "00:48.466"
+      },
+      {
+        "beat_number": 75,
+        "time_seconds": 49.184723936,
+        "time_mmss": "00:49.185"
+      },
+      {
+        "beat_number": 76,
+        "time_seconds": 49.854322628,
+        "time_mmss": "00:49.854"
+      },
+      {
+        "beat_number": 77,
+        "time_seconds": 50.521221326,
+        "time_mmss": "00:50.521"
+      },
+      {
+        "beat_number": 78,
+        "time_seconds": 51.143300111,
+        "time_mmss": "00:51.143"
+      },
+      {
+        "beat_number": 79,
+        "time_seconds": 51.768618889,
+        "time_mmss": "00:51.769"
+      },
+      {
+        "beat_number": 80,
+        "time_seconds": 52.402037652,
+        "time_mmss": "00:52.402"
+      },
+      {
+        "beat_number": 81,
+        "time_seconds": 53.037076412,
+        "time_mmss": "00:53.037"
+      },
+      {
+        "beat_number": 82,
+        "time_seconds": 53.727195064,
+        "time_mmss": "00:53.727"
+      },
+      {
+        "beat_number": 83,
+        "time_seconds": 54.398413753,
+        "time_mmss": "00:54.398"
+      },
+      {
+        "beat_number": 84,
+        "time_seconds": 55.035612509,
+        "time_mmss": "00:55.036"
+      },
+      {
+        "beat_number": 85,
+        "time_seconds": 55.653371302,
+        "time_mmss": "00:55.653"
+      },
+      {
+        "beat_number": 86,
+        "time_seconds": 56.271130095,
+        "time_mmss": "00:56.271"
+      },
+      {
+        "beat_number": 87,
+        "time_seconds": 56.888888889,
+        "time_mmss": "00:56.889"
+      },
+      {
+        "beat_number": 88,
+        "time_seconds": 57.506647682,
+        "time_mmss": "00:57.507"
+      },
+      {
+        "beat_number": 89,
+        "time_seconds": 58.124406476,
+        "time_mmss": "00:58.124"
+      },
+      {
+        "beat_number": 90,
+        "time_seconds": 58.742165269,
+        "time_mmss": "00:58.742"
+      },
+      {
+        "beat_number": 91,
+        "time_seconds": 59.359924063,
+        "time_mmss": "00:59.360"
+      },
+      {
+        "beat_number": 92,
+        "time_seconds": 60.023042767,
+        "time_mmss": "01:00.023"
+      },
+      {
+        "beat_number": 93,
+        "time_seconds": 60.618661604,
+        "time_mmss": "01:00.619"
+      },
+      {
+        "beat_number": 94,
+        "time_seconds": 61.225620419,
+        "time_mmss": "01:01.226"
+      },
+      {
+        "beat_number": 95,
+        "time_seconds": 61.830959236,
+        "time_mmss": "01:01.831"
+      },
+      {
+        "beat_number": 96,
+        "time_seconds": 62.46923799,
+        "time_mmss": "01:02.469"
+      },
+      {
+        "beat_number": 97,
+        "time_seconds": 63.112916733,
+        "time_mmss": "01:03.113"
+      },
+      {
+        "beat_number": 98,
+        "time_seconds": 63.730675526,
+        "time_mmss": "01:03.731"
+      },
+      {
+        "beat_number": 99,
+        "time_seconds": 64.360314296,
+        "time_mmss": "01:04.360"
+      },
+      {
+        "beat_number": 100,
+        "time_seconds": 65.039632969,
+        "time_mmss": "01:05.040"
+      },
+      {
+        "beat_number": 101,
+        "time_seconds": 65.698431683,
+        "time_mmss": "01:05.698"
+      },
+      {
+        "beat_number": 102,
+        "time_seconds": 66.367490376,
+        "time_mmss": "01:06.367"
+      },
+      {
+        "beat_number": 103,
+        "time_seconds": 67.021429099,
+        "time_mmss": "01:07.021"
+      },
+      {
+        "beat_number": 104,
+        "time_seconds": 67.734227707,
+        "time_mmss": "01:07.734"
+      },
+      {
+        "beat_number": 105,
+        "time_seconds": 68.43892633,
+        "time_mmss": "01:08.439"
+      },
+      {
+        "beat_number": 106,
+        "time_seconds": 69.203564837,
+        "time_mmss": "01:09.204"
+      },
+      {
+        "beat_number": 107,
+        "time_seconds": 69.846163582,
+        "time_mmss": "01:09.846"
+      },
+      {
+        "beat_number": 108,
+        "time_seconds": 70.585962137,
+        "time_mmss": "01:10.586"
+      },
+      {
+        "beat_number": 109,
+        "time_seconds": 71.259880821,
+        "time_mmss": "01:11.260"
+      },
+      {
+        "beat_number": 110,
+        "time_seconds": 71.924619522,
+        "time_mmss": "01:11.925"
+      },
+      {
+        "beat_number": 111,
+        "time_seconds": 72.598538206,
+        "time_mmss": "01:12.599"
+      },
+      {
+        "beat_number": 112,
+        "time_seconds": 73.2670569,
+        "time_mmss": "01:13.267"
+      },
+      {
+        "beat_number": 113,
+        "time_seconds": 73.923155619,
+        "time_mmss": "01:13.923"
+      },
+      {
+        "beat_number": 114,
+        "time_seconds": 74.597074303,
+        "time_mmss": "01:14.597"
+      },
+      {
+        "beat_number": 115,
+        "time_seconds": 75.251013025,
+        "time_mmss": "01:15.251"
+      },
+      {
+        "beat_number": 116,
+        "time_seconds": 75.924931709,
+        "time_mmss": "01:15.925"
+      },
+      {
+        "beat_number": 117,
+        "time_seconds": 76.680930233,
+        "time_mmss": "01:16.681"
+      },
+      {
+        "beat_number": 118,
+        "time_seconds": 77.45528872,
+        "time_mmss": "01:17.455"
+      },
+      {
+        "beat_number": 119,
+        "time_seconds": 78.129207404,
+        "time_mmss": "01:18.129"
+      },
+      {
+        "beat_number": 120,
+        "time_seconds": 78.845246005,
+        "time_mmss": "01:18.845"
+      },
+      {
+        "beat_number": 121,
+        "time_seconds": 79.575324579,
+        "time_mmss": "01:19.575"
+      },
+      {
+        "beat_number": 122,
+        "time_seconds": 80.282723198,
+        "time_mmss": "01:20.283"
+      },
+      {
+        "beat_number": 123,
+        "time_seconds": 80.928561936,
+        "time_mmss": "01:20.929"
+      },
+      {
+        "beat_number": 124,
+        "time_seconds": 81.574400675,
+        "time_mmss": "01:21.574"
+      },
+      {
+        "beat_number": 125,
+        "time_seconds": 82.220239414,
+        "time_mmss": "01:22.220"
+      },
+      {
+        "beat_number": 126,
+        "time_seconds": 82.858518167,
+        "time_mmss": "01:22.859"
+      },
+      {
+        "beat_number": 127,
+        "time_seconds": 83.448197015,
+        "time_mmss": "01:23.448"
+      },
+      {
+        "beat_number": 128,
+        "time_seconds": 84.02437589,
+        "time_mmss": "01:24.024"
+      },
+      {
+        "beat_number": 129,
+        "time_seconds": 84.604334757,
+        "time_mmss": "01:24.604"
+      },
+      {
+        "beat_number": 130,
+        "time_seconds": 85.194013605,
+        "time_mmss": "01:25.194"
+      }
+    ],
+    "beats_count_real": 130,
+    "numbering_policy": "La numeración se recalcula siempre desde beats ordenado: enumerate(beats, start=1).",
+    "selected_beat_index": 11,
+    "selected_beat_number": 12,
+    "target_beat_count_text": "130",
+    "play_cursor_time": 11.2054136,
+    "zoom_level": 8.17215094,
+    "viewport_start": 7.516440847,
+    "last_detection_info": "Algoritmo: librosa.beat.beat_track | Detectados: 157 | Distribuidos: 130 | Tempo aprox.: 112.35 BPM",
+    "beat_click_enabled": true,
+    "playback_speed_factor": 0.5,
+    "session_name_text": "Alfred Cortot_ Chopin Scherzo No (mp3cut.net)"
+  },
+  "notes": "Sesión de trabajo editable. No reemplaza la exportación final CSV/Excel. Los números de pulso no se usan como base; se regeneran desde la lista real de tiempos."
+}

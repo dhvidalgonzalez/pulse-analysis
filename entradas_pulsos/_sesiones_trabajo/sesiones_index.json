@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "audios": {
+    "Alfred_Cortot__Chopin_Scherzo_No__mp3cut.net__779c1287883a": {
+      "audio": {
+        "name": "Alfred Cortot_ Chopin Scherzo No (mp3cut.net).mp3",
+        "path": "audio_segmentado\\Alfred Cortot_ Chopin Scherzo No (mp3cut.net).mp3",
+        "size_bytes": 812467,
+        "modified_time": 1780320443.0242987,
+        "duration_seconds": 85.212517
+      },
+      "sessions": [
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Alfred_Cortot__Chopin_Scherzo_No__mp3cut.net__779c1287883a_manual_Alfred_Cortot__Chopin_Scherzo_No__mp3cut.n_20260601_095729.json",
+          "saved_at": "2026-06-01T09:57:29",
+          "mode": "manual",
+          "session_name": "Alfred Cortot_ Chopin Scherzo No (mp3cut.net)",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Alfred_Cortot__Chopin_Scherzo_No__mp3cut.net__779c1287883a_auto_Alfred_Cortot__Chopin_Scherzo_No__mp3cut.n_20260601_095738.json",
+          "saved_at": "2026-06-01T09:57:38",
+          "mode": "auto",
+          "session_name": "Alfred Cortot_ Chopin Scherzo No (mp3cut.net) auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Alfred_Cortot__Chopin_Scherzo_No__mp3cut.net__779c1287883a_manual_Alfred_Cortot__Chopin_Scherzo_No__mp3cut.n_20260601_105056.json",
+          "saved_at": "2026-06-01T10:50:56",
+          "mode": "manual",
+          "session_name": "Alfred Cortot_ Chopin Scherzo No (mp3cut.net) auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Alfred_Cortot__Chopin_Scherzo_No__mp3cut.net__779c1287883a_auto_Alfred_Cortot__Chopin_Scherzo_No__mp3cut.n_20260601_105150.json",
+          "saved_at": "2026-06-01T10:51:50",
+          "mode": "auto",
+          "session_name": "Alfred Cortot_ Chopin Scherzo No (mp3cut.net) auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Alfred_Cortot__Chopin_Scherzo_No__mp3cut.net__779c1287883a_auto_Alfred_Cortot__Chopin_Scherzo_No__mp3cut.n_20260601_105259.json",
+          "saved_at": "2026-06-01T10:52:59",
+          "mode": "auto",
+          "session_name": "Alfred Cortot_ Chopin Scherzo No (mp3cut.net) auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Alfred_Cortot__Chopin_Scherzo_No__mp3cut.net__779c1287883a_auto_Alfred_Cortot__Chopin_Scherzo_No__mp3cut.n_20260601_105416.json",
+          "saved_at": "2026-06-01T10:54:16",
+          "mode": "auto",
+          "session_name": "Alfred Cortot_ Chopin Scherzo No (mp3cut.net) auto auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Alfred_Cortot__Chopin_Scherzo_No__mp3cut.net__779c1287883a_auto_Alfred_Cortot__Chopin_Scherzo_No__mp3cut.n_20260601_105609.json",
+          "saved_at": "2026-06-01T10:56:09",
+          "mode": "auto",
+          "session_name": "Alfred Cortot_ Chopin Scherzo No (mp3cut.net) auto auto auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        }
+      ],
+      "latest_session": "entradas_pulsos\\_sesiones_trabajo\\Alfred_Cortot__Chopin_Scherzo_No__mp3cut.net__779c1287883a_auto_Alfred_Cortot__Chopin_Scherzo_No__mp3cut.n_20260601_105609.json",
+      "latest_saved_at": "2026-06-01T10:56:09"
+    },
+    "Chopin__Scherzo_No__mp3cut.net__98ed0b67fb64": {
+      "audio": {
+        "name": "Chopin_ Scherzo No (mp3cut.net).mp3",
+        "path": "audio_segmentado\\Chopin_ Scherzo No (mp3cut.net).mp3",
+        "size_bytes": 1167962,
+        "modified_time": 1780320694.9520316,
+        "duration_seconds": 107.442721
+      },
+      "sessions": [
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_No__mp3cut.net__98ed0b67fb64_manual_Chopin__Scherzo_No__mp3cut.net__20260601_111532.json",
+          "saved_at": "2026-06-01T11:15:32",
+          "mode": "manual",
+          "session_name": "Chopin_ Scherzo No (mp3cut.net)",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_No__mp3cut.net__98ed0b67fb64_manual_Chopin__Scherzo_No__mp3cut.net__20260601_113753.json",
+          "saved_at": "2026-06-01T11:37:53",
+          "mode": "manual",
+          "session_name": "Chopin_ Scherzo No (mp3cut.net)",
+          "beats_count": 130,
+          "beats_count_real": 130
+        }
+      ],
+      "latest_session": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_No__mp3cut.net__98ed0b67fb64_manual_Chopin__Scherzo_No__mp3cut.net__20260601_113753.json",
+      "latest_saved_at": "2026-06-01T11:37:53"
+    },
+    "Chopin__Scherzo_Arrau_844ef3d53b52": {
+      "audio": {
+        "name": "Chopin_ Scherzo_Arrau.mp3",
+        "path": "audio_segmentado\\Chopin_ Scherzo_Arrau.mp3",
+        "size_bytes": 1167962,
+        "modified_time": 1780320694.9520316,
+        "duration_seconds": 107.442721
+      },
+      "sessions": [
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Arrau_844ef3d53b52_auto_Chopin__Scherzo_No__mp3cut.net__auto_20260601_121837.json",
+          "saved_at": "2026-06-01T12:18:37",
+          "mode": "auto",
+          "session_name": "Chopin_ Scherzo No (mp3cut.net) auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Arrau_844ef3d53b52_auto_Chopin__Scherzo_No__mp3cut.net__auto_auto_20260601_121854.json",
+          "saved_at": "2026-06-01T12:18:54",
+          "mode": "auto",
+          "session_name": "Chopin_ Scherzo No (mp3cut.net) auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Arrau_844ef3d53b52_auto_Chopin__Scherzo_No__mp3cut.net__auto_auto__20260601_121923.json",
+          "saved_at": "2026-06-01T12:19:23",
+          "mode": "auto",
+          "session_name": "Chopin_ Scherzo No (mp3cut.net) auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Arrau_844ef3d53b52_auto_Chopin__Scherzo_No__mp3cut.net__auto_auto__20260601_121946.json",
+          "saved_at": "2026-06-01T12:19:46",
+          "mode": "auto",
+          "session_name": "Chopin_ Scherzo No (mp3cut.net) auto auto auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Arrau_844ef3d53b52_auto_Chopin__Scherzo_No__mp3cut.net__auto_auto__20260601_122635.json",
+          "saved_at": "2026-06-01T12:26:35",
+          "mode": "auto",
+          "session_name": "Chopin_ Scherzo No (mp3cut.net) auto auto auto auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Arrau_844ef3d53b52_auto_Chopin__Scherzo_No__mp3cut.net__auto_auto__20260601_122649.json",
+          "saved_at": "2026-06-01T12:26:49",
+          "mode": "auto",
+          "session_name": "Chopin_ Scherzo No (mp3cut.net) auto auto auto auto auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Arrau_844ef3d53b52_manual_Chopin__Scherzo_No__mp3cut.net__auto_auto_20260601_122837.json",
+          "saved_at": "2026-06-01T12:28:37",
+          "mode": "manual",
+          "session_name": "Chopin_ Scherzo No (mp3cut.net) auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Arrau_844ef3d53b52_auto_Chopin__Scherzo_No__mp3cut.net__auto_auto__20260601_122840.json",
+          "saved_at": "2026-06-01T12:28:40",
+          "mode": "auto",
+          "session_name": "Chopin_ Scherzo No (mp3cut.net) auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Arrau_844ef3d53b52_auto_Chopin__Scherzo_No__mp3cut.net__auto_auto__20260601_125817.json",
+          "saved_at": "2026-06-01T12:58:17",
+          "mode": "auto",
+          "session_name": "Chopin_ Scherzo No (mp3cut.net) auto auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Arrau_844ef3d53b52_auto_Chopin__Scherzo_No__mp3cut.net__auto_auto__20260601_131124.json",
+          "saved_at": "2026-06-01T13:11:24",
+          "mode": "auto",
+          "session_name": "Chopin_ Scherzo No (mp3cut.net) auto auto auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Arrau_844ef3d53b52_auto_Chopin__Scherzo_No__mp3cut.net__auto_auto__20260601_172958.json",
+          "saved_at": "2026-06-01T17:29:58",
+          "mode": "auto",
+          "session_name": "Chopin_ Scherzo No (mp3cut.net) auto auto auto auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Arrau_844ef3d53b52_auto_Chopin__Scherzo_No__mp3cut.net__auto_auto__20260601_222602.json",
+          "saved_at": "2026-06-01T22:26:02",
+          "mode": "auto",
+          "session_name": "Chopin_ Scherzo No (mp3cut.net) auto auto auto auto auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Arrau_844ef3d53b52_auto_Chopin__Scherzo_No__mp3cut.net__auto_auto__20260601_232703.json",
+          "saved_at": "2026-06-01T23:27:03",
+          "mode": "auto",
+          "session_name": "Chopin_ Scherzo No (mp3cut.net) auto auto auto auto auto auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Arrau_844ef3d53b52_auto_Chopin__Scherzo_No__mp3cut.net__auto_auto__20260602_150058.json",
+          "saved_at": "2026-06-02T15:00:58",
+          "mode": "auto",
+          "session_name": "Chopin_ Scherzo No (mp3cut.net) auto auto auto auto auto auto auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        }
+      ],
+      "latest_session": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Arrau_844ef3d53b52_auto_Chopin__Scherzo_No__mp3cut.net__auto_auto__20260602_150058.json",
+      "latest_saved_at": "2026-06-02T15:00:58"
+    },
+    "Chopin__Scherzo_Cortot_0c07a49182df": {
+      "audio": {
+        "name": "Chopin_ Scherzo_Cortot.mp3",
+        "path": "audio_segmentado\\Chopin_ Scherzo_Cortot.mp3",
+        "size_bytes": 812467,
+        "modified_time": 1780320443.0242987,
+        "duration_seconds": 85.212517
+      },
+      "sessions": [
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Cortot_0c07a49182df_auto_Chopin__Scherzo_No__mp3cut.net__auto_auto_20260601_121846.json",
+          "saved_at": "2026-06-01T12:18:46",
+          "mode": "auto",
+          "session_name": "Chopin_ Scherzo No (mp3cut.net) auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Cortot_0c07a49182df_auto_Chopin__Scherzo_No__mp3cut.net__auto_auto__20260601_121920.json",
+          "saved_at": "2026-06-01T12:19:20",
+          "mode": "auto",
+          "session_name": "Chopin_ Scherzo No (mp3cut.net) auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Cortot_0c07a49182df_auto_Chopin__Scherzo_No__mp3cut.net__auto_auto__20260601_121924.json",
+          "saved_at": "2026-06-01T12:19:24",
+          "mode": "auto",
+          "session_name": "Chopin_ Scherzo No (mp3cut.net) auto auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Cortot_0c07a49182df_auto_Chopin__Scherzo_No__mp3cut.net__auto_auto__20260601_122014.json",
+          "saved_at": "2026-06-01T12:20:14",
+          "mode": "auto",
+          "session_name": "Chopin_ Scherzo No (mp3cut.net) auto auto auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Cortot_0c07a49182df_manual_Chopin__Scherzo_No__mp3cut.net__auto_auto__20260601_122725.json",
+          "saved_at": "2026-06-01T12:27:25",
+          "mode": "manual",
+          "session_name": "Chopin_ Scherzo No (mp3cut.net) auto auto auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Cortot_0c07a49182df_auto_Chopin__Scherzo_No__mp3cut.net__auto_auto__20260601_122752.json",
+          "saved_at": "2026-06-01T12:27:52",
+          "mode": "auto",
+          "session_name": "Chopin_ Scherzo No (mp3cut.net) auto auto auto auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Cortot_0c07a49182df_manual_Alfred_Cortot__Chopin_Scherzo_No__mp3cut.n_20260601_122856.json",
+          "saved_at": "2026-06-01T12:28:56",
+          "mode": "manual",
+          "session_name": "Alfred Cortot_ Chopin Scherzo No (mp3cut.net) auto auto auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Cortot_0c07a49182df_auto_Alfred_Cortot__Chopin_Scherzo_No__mp3cut.n_20260601_124359.json",
+          "saved_at": "2026-06-01T12:43:59",
+          "mode": "auto",
+          "session_name": "Alfred Cortot_ Chopin Scherzo No (mp3cut.net) auto auto auto auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Cortot_0c07a49182df_auto_Alfred_Cortot__Chopin_Scherzo_No__mp3cut.n_20260601_125829.json",
+          "saved_at": "2026-06-01T12:58:29",
+          "mode": "auto",
+          "session_name": "Alfred Cortot_ Chopin Scherzo No (mp3cut.net) auto auto auto auto auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Cortot_0c07a49182df_auto_Alfred_Cortot__Chopin_Scherzo_No__mp3cut.n_20260601_131125.json",
+          "saved_at": "2026-06-01T13:11:25",
+          "mode": "auto",
+          "session_name": "Alfred Cortot_ Chopin Scherzo No (mp3cut.net) auto auto auto auto auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Cortot_0c07a49182df_auto_Alfred_Cortot__Chopin_Scherzo_No__mp3cut.n_20260601_174053.json",
+          "saved_at": "2026-06-01T17:40:53",
+          "mode": "auto",
+          "session_name": "Alfred Cortot_ Chopin Scherzo No (mp3cut.net) auto auto auto auto auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Cortot_0c07a49182df_auto_Alfred_Cortot__Chopin_Scherzo_No__mp3cut.n_20260601_222602.json",
+          "saved_at": "2026-06-01T22:26:02",
+          "mode": "auto",
+          "session_name": "Alfred Cortot_ Chopin Scherzo No (mp3cut.net) auto auto auto auto auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        },
+        {
+          "path": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Cortot_0c07a49182df_auto_Alfred_Cortot__Chopin_Scherzo_No__mp3cut.n_20260602_170223.json",
+          "saved_at": "2026-06-02T17:02:23",
+          "mode": "auto",
+          "session_name": "Alfred Cortot_ Chopin Scherzo No (mp3cut.net) auto auto auto auto auto auto auto",
+          "beats_count": 130,
+          "beats_count_real": 130
+        }
+      ],
+      "latest_session": "entradas_pulsos\\_sesiones_trabajo\\Chopin__Scherzo_Cortot_0c07a49182df_auto_Alfred_Cortot__Chopin_Scherzo_No__mp3cut.n_20260602_170223.json",
+      "latest_saved_at": "2026-06-02T17:02:23"
+    }
+  }
+}
